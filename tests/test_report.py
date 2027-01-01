@@ -27,15 +27,15 @@ class OledReport(unittest.TestCase):
         self.assertIn("90 Гц выстояли минуту", events)
         self.assertEqual(events.count("на экране 60"), 2)
 
-    def test_diary_line_periods(self):
-        diary = (ROOT / "README.md").read_text(encoding="utf-8")
+    def test_report_line_periods(self):
+        report = (ROOT / "README.md").read_text(encoding="utf-8")
         for hz in (60, 90, 120):
             rows = 1300 * hz
             frame_ms = f"{1000 / hz:.2f}".replace(".", ",")
             line_us = f"{1_000_000 / rows:.2f}".replace(".", ",")
             count = f"{rows:,}".replace(",", " ")
-            self.assertIn(f"| {hz} Гц | {frame_ms} мс | {count} | {line_us} мкс |", diary)
-        self.assertIn("@Cooler3D", diary)
+            self.assertIn(f"| {hz} Гц | {frame_ms} мс | {count} | {line_us} мкс |", report)
+        self.assertIn("@Cooler3D", report)
 
     def test_headers(self):
         data = bytes(range(64))
