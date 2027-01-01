@@ -1,0 +1,33 @@
+{
+  "r52": {
+    "size": 6713344,
+    "sha256": "891bc7a62bad2d66700953442bd75072a6f522db407c46eb40248ad4a8161d8f"
+  },
+  "r53": {
+    "size": 6713344,
+    "sha256": "02e857017762282437976e91ffaee1b3ec916e5c6ec25034aa43b17550eca3ff",
+    "selector": 6,
+    "tables": {
+      "init": {
+        "offset": "0xec0d0",
+        "stride": 32,
+        "records": 42,
+        "indices": [
+          20,
+          28
+        ],
+        "headers_sha256": "c2f54a7b0fa38e8af2464c8c0bd64a350ae77b294dbb937f76234d6b53d88752"
+      },
+      "shutdown": {
+        "offset": "0xec690",
+        "stride": 32,
+        "records": 36,
+        "indices": [
+          28,
+          30
+        ],
+        "headers_sha256": "9abc550a8e5110950a82e91bbdd657af109cb8b7c1eb05ad4c4b401c7c5bda76"
+      }
+    }
+  }
+}

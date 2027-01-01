@@ -1,10 +1,6 @@
-# Панель: что проверено в вендорской области
+# Архив ранних проверок панели
 
-**Short version (EN):** six probes into the vendor register area of the Samsung
-AMS699VC01 (Switch OLED). All negative. Register pages don't exist, lock level 3
-exposes nothing beyond level 2, the low address range is empty, only four of
-forty-one registers accept writes at all, and both plausible gate-timing
-candidates were swept byte by byte with no effect. The readable map is exhausted.
+> Эти опыты предшествовали проверке полного набора таймингов. Отрицательный результат для одного байта нельзя переносить на согласованный набор из восьми блоков. [Актуальная схема RCU](docs/rcu.md)
 
 Всё ниже — измерено на живой консоли, чтением из железа. Отрицательные
 результаты приведены целиком: каждый закрывает направление, в которое иначе
